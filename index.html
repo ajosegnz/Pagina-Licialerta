@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiciAlerta - Alertas de Licitaciones Públicas</title>
+    
+    <!-- Meta tags para SEO -->
+    <meta name="description" content="Recibe alertas personalizadas de licitaciones públicas en tu celular. Monitoreamos diariamente las convocatorias del Estado para tu empresa.">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Google Fonts: Outfit (títulos) e Inter (cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Efectos de Luces de Fondo (Glow) para estética premium -->
+    <div class="bg-glow bg-glow-orange"></div>
+    <div class="bg-glow bg-glow-red"></div>
+
+    <div class="container">
+        <!-- Encabezado / Logo -->
+        <header class="header">
+            <img src="assets/logo.png" alt="LiciAlerta Logo" id="logo" class="logo">
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="main-content">
+            <!-- Banner de la OECE -->
+            <div class="banner-wrapper">
+                <img src="assets/oece_building.png" alt="Fachada del edificio de la OECE" class="banner-img">
+            </div>
+
+            <!-- Sección de textos -->
+            <div class="text-section">
+                <span class="pre-title">Alertas de licitaciones públicas</span>
+                <h1 class="main-title">Recibe alertas de <span class="highlight-orange">licitaciones públicas</span> que realmente le interesan a tu empresa</h1>
+                <p class="description-para">
+                    Licialerta monitorea diariamente las convocatorias del Estado y te notifica únicamente aquellas que coinciden con el rubro, productos o servicios de tu empresa.
+                </p>
+            </div>
+
+            <!-- Formulario de Registro -->
+            <div class="form-wrapper">
+                <form id="registro-form" class="registration-form" novalidate>
+                    <div class="input-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                        <span class="error-msg" id="error-nombre">Por favor, ingresa tu nombre</span>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="whatsapp">Número de WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" placeholder="Escribe tu número de WhatsApp" required>
+                        <span class="error-msg" id="error-whatsapp">Ingresa un número de WhatsApp válido</span>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="submit-btn">
+                        <span class="btn-text">Registrarme</span>
+                        <div class="spinner" id="btn-spinner"></div>
+                    </button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script de lógica -->
+    <script src="app.js"></script>
+</body>
+</html>
